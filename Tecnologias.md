@@ -17,4 +17,4 @@ Y una aplicación mobile para:
 * Visualizar un Evento Especifico (Todos los Roles)
 * Generar una Nomina de Deportistas para un Evento Especifico (Rol Entrenador/Responsable)
 * Visualizar la Nomina de Deportistas (Rol Deportista)
-* Obtener la Guía de Indicaciones para dirigirse a la Locación del Evento Especifico (Todos los Roles)
+* Obtener la Guía de Indicaciones para dirigirse a la Locación del Evento Específico (Todos los Roles)
