@@ -3,8 +3,8 @@
 ### Tecnología para implementar la persistencia (modelo de datos)
 * MongoDB
 ### Tecnología para implementar la interfaz de usuario (presentación)
-* VueJS
-* Ionic
+* VueJS (web)
+* Ionic (mobile)
 
 ### Descripción de la arquitectura a utilizar:
 Consta de dos aplicaciones, una web desde donde el Rol de Gestión podrá:
